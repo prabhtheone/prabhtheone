@@ -1,8 +1,8 @@
 {
   "username": "prabhtheone",
-  "updated_at": "2026-12-02T02:41:14.252600+00:00",
-  "total": 515,
-  "active_days": 70,
+  "updated_at": "2026-12-03T07:30:45.714498+00:00",
+  "total": 516,
+  "active_days": 71,
   "best_day": 60,
   "days": [
     {
@@ -1842,6 +1842,11 @@
     },
     {
       "date": "2026-12-02",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
