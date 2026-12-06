@@ -1,45 +1,10 @@
 {
   "username": "prabhtheone",
-  "updated_at": "2026-12-05T15:41:25.319541+00:00",
-  "total": 519,
-  "active_days": 73,
+  "updated_at": "2026-12-06T15:43:24.923323+00:00",
+  "total": 535,
+  "active_days": 75,
   "best_day": 60,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1857,8 +1822,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0,
-      "level": 0
+      "count": 10,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 6,
+      "level": 1
     }
   ]
 }
