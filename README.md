@@ -5,7 +5,7 @@
 <img src="./cards/ticker.svg" width="100%" alt="C, C++, Python, open source and engineering" />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=36BFFA&center=true&vCenter=true&width=760&height=42&lines=Building+one+mission+at+a+time;Learning+C%2B%2B+and+computer+science;Reading+code%2C+debugging+and+testing;Contributing+to+open+source" alt="Typing animation: building, learning, debugging and contributing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=FFC857&center=true&vCenter=true&width=760&height=42&lines=Building+one+mission+at+a+time;Learning+C%2B%2B+and+computer+science;Reading+code%2C+debugging+and+testing;Contributing+to+open+source" alt="Typing animation: building, learning, debugging and contributing" />
 </a>
 
 <br/>
@@ -32,14 +32,14 @@ I'm a B.Tech Computer Science student learning by building, breaking, debugging 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C-0B1220?style=for-the-badge&logo=c&logoColor=36BFFA" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-0B1220?style=for-the-badge&logo=cplusplus&logoColor=36BFFA" alt="C++" />
-<img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=7DD3FC" alt="Python" />
-<img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=D6AD60" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=EAF2F8" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-0B1220?style=for-the-badge&logo=visualstudiocode&logoColor=36BFFA" alt="VS Code" />
-<img src="https://img.shields.io/badge/Bash-0B1220?style=for-the-badge&logo=gnubash&logoColor=7DD3FC" alt="Bash" />
-<img src="https://img.shields.io/badge/CMake-0B1220?style=for-the-badge&logo=cmake&logoColor=D6AD60" alt="CMake" />
+<img src="https://img.shields.io/badge/C-090B1F?style=for-the-badge&logo=c&logoColor=FFC857" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-245BDB?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF" alt="C++" />
+<img src="https://img.shields.io/badge/Python-6937B8?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" />
+<img src="https://img.shields.io/badge/Git-FFC857?style=for-the-badge&logo=git&logoColor=090B1F" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-E63946?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-24C8FF?style=for-the-badge&logo=visualstudiocode&logoColor=090B1F" alt="VS Code" />
+<img src="https://img.shields.io/badge/Bash-FF6B8A?style=for-the-badge&logo=gnubash&logoColor=090B1F" alt="Bash" />
+<img src="https://img.shields.io/badge/CMake-24124D?style=for-the-badge&logo=cmake&logoColor=FFC857" alt="CMake" />
 
 </div>
 
@@ -109,7 +109,7 @@ I'm a B.Tech Computer Science student learning by building, breaking, debugging 
 <a href="https://www.linkedin.com/in/prabhjot-singh-6aa788432"><img src="https://img.shields.io/badge/LinkedIn-Connect-243B55?style=for-the-badge&logo=linkedin&logoColor=36BFFA" alt="LinkedIn profile" /></a>
 <a href="https://prabhtheone.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-243B55?style=for-the-badge&logo=vercel&logoColor=D6AD60" alt="Portfolio website" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=115&color=0:0B1220,50:243B55,100:36BFFA" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=115&color=0:090B1F,20:245BDB,45:6937B8,70:E63946,100:FFC857" width="100%" alt="" />
 
 <sub>Whatever it takes. One commit at a time. ⚡</sub>
 
