@@ -1,3 +1,4 @@
+```html
 <p align="center">
   <img src="cards/hero.svg" alt="Prabhjot Singh — CSE Developer" width="100%" />
 </p>
@@ -19,12 +20,13 @@ I'm a first-year **B.Tech Computer Science student at IK Gujral Punjab Technical
 I build primarily with **C**, explore **C++ and Python**, and enjoy understanding how software works beneath the surface. My focus is on writing maintainable code, debugging carefully, adding tests, and contributing useful changes to open-source projects.
 
 | Focus | What I'm working with |
-|---|---|
-| Core | C, C++, Python |
-| Learning | Pointers, memory management, STL, DSA, systems programming |
-| Engineering | Git, GitHub Actions, CMake, testing, debugging |
-| ML | TensorFlow, Keras, computer vision |
-| Web | React, JavaScript, Tailwind CSS |
+|:---|:---|
+| **Core** | C, C++, Python |
+| **Learning** | Pointers, memory management, STL, DSA, systems programming |
+| **Engineering** | Git, GitHub Actions, CMake, testing, debugging |
+| **ML** | TensorFlow, Keras, computer vision |
+| **Web** | React, JavaScript, Tailwind CSS |
+```
 
 ## Featured work
 
