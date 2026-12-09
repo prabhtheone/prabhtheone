@@ -10,7 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "cards"
 DATA = ROOT / "data" / "contributions.json"
 STATIC = os.getenv("STATIC", "0") == "1"
-BG, PANEL, EDGE, FG, MUTED, GREEN, BLUE = "#0B080A", "#190D10", "#42131D", "#FFF1F2", "#D6A3AA", "#FF3B4E", "#FF7A86"
+BG, PANEL, EDGE, FG, MUTED, GREEN, BLUE = "#090B1F", "#151B38", "#6937B8", "#F3F6FF", "#A9B5D4", "#E63946", "#24C8FF"
+GOLD, ROSE, ROYAL, DEEP = "#FFC857", "#FF6B8A", "#245BDB", "#24124D"
 REPOS = [
  ("CivicBin AI", "civicbin-ai", "Python · Vision workflow", "Documentation-first, evidence-led video review workflow with human verification."),
  ("Crop AI", "crop-ai", "TensorFlow · Computer vision", "Two-stage classifier for five crops, with additional Guava quality grading."),
@@ -51,7 +52,7 @@ def svg(name, body, w=1000, h=260, delay=0, fonts=""):
     <title>{esc(name)}</title><defs><linearGradient id="shine"><stop stop-color="{GREEN}" stop-opacity=".2"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></linearGradient></defs>
     <style>{fonts}text{{font-family:Inter,Arial,sans-serif}}.mono{{font-family:Plex,'Courier New',monospace}}</style>{motion}
     <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="22" fill="{BG}" stroke="{EDGE}"/>
-    <rect x="1" y="1" width="{w-2}" height="5" rx="3" fill="{GREEN}" opacity=".85"/>
+    <rect x="1" y="1" width="{w-2}" height="5" rx="3" fill="url(#energy)" opacity=".95"/>
     <g class="card-enter">{body}{smil}</g></svg>'''
 def txt(x,y,s,size=22,fill=FG,weight=400,cls=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" font-weight="{weight}" class="{cls}">{esc(s)}</text>'
@@ -73,9 +74,9 @@ def code_line(y, parts, size=16):
 def render_whoami(fonts):
     body = txt(45, 48, "WHOAMI // DEVELOPER PROFILE", 14, GREEN, 700, "mono")
     body += rect(35, 68, 930, 270, PANEL, 16, EDGE)
-    body += '<circle cx="62" cy="91" r="4" fill="#FF3B4E"/>'
-    body += '<circle cx="77" cy="91" r="4" fill="#FF7A86"/>'
-    body += '<circle cx="92" cy="91" r="4" fill="#6B3039"/>'
+    body += '<circle cx="62" cy="91" r="4" fill="{GREEN}"/>'
+    body += '<circle cx="77" cy="91" r="4" fill="{GOLD}"/>'
+    body += '<circle cx="92" cy="91" r="4" fill="{ROYAL}"/>'
     body += txt(118, 96, "~/prabhjot/profile.cpp", 11, MUTED, 500, "mono")
     lines = [
         (126, [(GREEN, "struct "), (FG, "Developer"), (GREEN, " {")], 18),
@@ -89,17 +90,17 @@ def render_whoami(fonts):
     for y, parts, size in lines:
         body += code_line(y, parts, size)
     if not STATIC:
-        body += '<circle cx="908" cy="92" r="5" fill="#FF3B4E"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>'
+        body += '<circle cx="908" cy="92" r="5" fill="{GREEN}"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>'
     write("whoami.svg", body, 365, 0.35, fonts)
 
 def render_journey(fonts):
     body = txt(45, 48, "THE JOURNEY SO FAR", 15, GREEN, 700, "mono")
     body += txt(955, 48, "01 → 06  /  STILL IN PROGRESS", 11, MUTED, 500, "mono")
     body += '<defs><path id="journey-route" d="M175 91 H825 V281 H175"/></defs>'
-    body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="#6B3039" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 9"/>'
+    body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="{ROYAL}" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 9"/>'
     if not STATIC:
-        body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="#FF3B4E" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 210" opacity=".95"><animate attributeName="stroke-dashoffset" values="0;-696" dur="8s" repeatCount="indefinite"/></path>'
-        body += '<circle r="6" fill="#FFF1F2" stroke="#FF3B4E" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#journey-route"/></animateMotion></circle>'
+        body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="{GREEN}" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 210" opacity=".95"><animate attributeName="stroke-dashoffset" values="0;-696" dur="8s" repeatCount="indefinite"/></path>'
+        body += '<circle r="6" fill="{FG}" stroke="{GREEN}" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#journey-route"/></animateMotion></circle>'
 
     milestones = [
         ("01", "FOUNDATIONS", ["C, C++, DSA and problem solving", "built through regular practice,", "debugging and learning by doing."]),
@@ -143,14 +144,14 @@ def main():
     # motto appear as if it is being typed, one character at a time.
     terminal = (
       rect(76,158,520,58,PANEL,12,EDGE)
-      + '<circle cx="96" cy="174" r="3.5" fill="#FF3B4E"/>'
-      + '<circle cx="109" cy="174" r="3.5" fill="#FF7A86"/>'
-      + '<circle cx="122" cy="174" r="3.5" fill="#6B3039"/>'
+      + '<circle cx="96" cy="174" r="3.5" fill="{GREEN}"/>'
+      + '<circle cx="109" cy="174" r="3.5" fill="{GOLD}"/>'
+      + '<circle cx="122" cy="174" r="3.5" fill="{ROYAL}"/>'
       + txt(142,179,"~/ideas",11,MUTED,500,"mono")
-      + '<text x="96" y="201" font-size="16" fill="#FF7A86" font-weight="600" class="mono">$</text>'
+      + '<text x="96" y="201" font-size="16" fill="{GOLD}" font-weight="600" class="mono">$</text>'
       + '<defs><clipPath id="typed-line"><rect x="116" y="183" width="0" height="23"><animate attributeName="width" values="0;352;352;0" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/></rect></clipPath></defs>'
-      + '<text x="116" y="201" font-size="16" fill="#FFF1F2" font-weight="600" class="mono" clip-path="url(#typed-line)">A man can die, but not his ideas.</text>'
-      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="#FF3B4E"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
+      + '<text x="116" y="201" font-size="16" fill="{FG}" font-weight="600" class="mono" clip-path="url(#typed-line)">A man can die, but not his ideas.</text>'
+      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="{GREEN}"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
     )
     hero = (
       rect(35,39,7,240,GREEN,4,GREEN)
