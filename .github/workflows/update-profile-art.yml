@@ -28,8 +28,6 @@ jobs:
         run: python -m pip install -r scripts/requirements.txt
       - name: Refresh daily contribution data
         run: python scripts/fetch_contributions.py
-      - name: Render existing animated contribution heatmap
-        run: python scripts/render_heatmap_svg.py
       - name: Render animated profile card stack
         run: python scripts/render_profile_cards.py
       - name: Rebase generated files onto the latest main
@@ -38,17 +36,15 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/profile-art/cards
           cp data/contributions.json /tmp/profile-art/contributions.json
-          cp contrib-heatmap.svg /tmp/profile-art/contrib-heatmap.svg
           cp cards/*.svg /tmp/profile-art/cards/
 
           git fetch origin main
           git reset --hard origin/main
 
           cp /tmp/profile-art/contributions.json data/contributions.json
-          cp /tmp/profile-art/contrib-heatmap.svg contrib-heatmap.svg
           cp /tmp/profile-art/cards/*.svg cards/
       - name: Commit refreshed artwork
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh animated profile cards [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg cards/*.svg"
+          file_pattern: "data/contributions.json cards/*.svg"
