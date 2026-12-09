@@ -49,7 +49,7 @@ def svg(name, body, w=1000, h=260, delay=0, fonts=""):
     if STATIC: motion='<style>.card-enter{opacity:1}</style>'
     smil = '' if STATIC else f'<animate class="smil" attributeName="opacity" from="0" to="1" dur="0.75s" begin="{delay}s" fill="freeze"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">
-    <title>{esc(name)}</title><defs><linearGradient id="shine"><stop stop-color="#E63946" stop-opacity=".2"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></linearGradient></defs>
+    <title>{esc(name)}</title><defs><linearGradient id="shine"><stop stop-color="{GREEN}" stop-opacity=".24"/><stop offset=".48" stop-color="{BLUE}" stop-opacity=".18"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></linearGradient><linearGradient id="energy"><stop stop-color="{ROYAL}"/><stop offset=".25" stop-color="{BLUE}"/><stop offset=".5" stop-color="{DEEP}"/><stop offset=".75" stop-color="{GREEN}"/><stop offset="1" stop-color="{GOLD}"/></linearGradient></defs>
     <style>{fonts}text{{font-family:Inter,Arial,sans-serif}}.mono{{font-family:Plex,'Courier New',monospace}}</style>{motion}
     <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="22" fill="#090B1F" stroke="{EDGE}"/>
     <rect x="1" y="1" width="{w-2}" height="5" rx="3" fill="url(#energy)" opacity=".95"/>
