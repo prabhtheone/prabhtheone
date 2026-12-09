@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "contributions.json"
 OUTPUT = ROOT / "contrib-heatmap.svg"
-COLORS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+COLORS = ["#151B38", "#245BDB", "#24C8FF", "#E63946", "#FFC857"]
 
 
 def main():
@@ -55,8 +55,8 @@ def main():
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contribution activity for {escape(payload.get("username", "GitHub user"))}</title>
 <desc id="desc">A calendar heatmap showing the daily contribution intensity over the last year.</desc>
-<style>text{{font-family:ui-monospace,monospace;fill:#94a3b8;font-size:11px}}.prompt{{fill:#86efac;font-size:13px;font-weight:600}}</style>
-<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
+<style>text{{font-family:ui-monospace,monospace;fill:#A9B5D4;font-size:11px}}.prompt{{fill:#FFC857;font-size:13px;font-weight:600}}</style>
+<rect width="100%" height="100%" rx="12" fill="#090B1F"/>
 <text x="18" y="23" class="prompt">prabhjot@github ~ $ contribution-activity</text>
 {''.join(months)}{''.join(shapes)}
 <text x="{legend_x - 34}" y="134">Less</text>{legend}<text x="{width - 28}" y="134">More</text>
