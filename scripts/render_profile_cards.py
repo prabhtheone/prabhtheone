@@ -49,9 +49,9 @@ def svg(name, body, w=1000, h=260, delay=0, fonts=""):
     if STATIC: motion='<style>.card-enter{opacity:1}</style>'
     smil = '' if STATIC else f'<animate class="smil" attributeName="opacity" from="0" to="1" dur="0.75s" begin="{delay}s" fill="freeze"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">
-    <title>{esc(name)}</title><defs><linearGradient id="shine"><stop stop-color="{GREEN}" stop-opacity=".2"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></linearGradient></defs>
+    <title>{esc(name)}</title><defs><linearGradient id="shine"><stop stop-color="#E63946" stop-opacity=".2"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></linearGradient></defs>
     <style>{fonts}text{{font-family:Inter,Arial,sans-serif}}.mono{{font-family:Plex,'Courier New',monospace}}</style>{motion}
-    <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="22" fill="{BG}" stroke="{EDGE}"/>
+    <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="22" fill="#090B1F" stroke="{EDGE}"/>
     <rect x="1" y="1" width="{w-2}" height="5" rx="3" fill="url(#energy)" opacity=".95"/>
     <g class="card-enter">{body}{smil}</g></svg>'''
 def txt(x,y,s,size=22,fill=FG,weight=400,cls=""):
@@ -74,9 +74,9 @@ def code_line(y, parts, size=16):
 def render_whoami(fonts):
     body = txt(45, 48, "WHOAMI // DEVELOPER PROFILE", 14, GREEN, 700, "mono")
     body += rect(35, 68, 930, 270, PANEL, 16, EDGE)
-    body += '<circle cx="62" cy="91" r="4" fill="{GREEN}"/>'
-    body += '<circle cx="77" cy="91" r="4" fill="{GOLD}"/>'
-    body += '<circle cx="92" cy="91" r="4" fill="{ROYAL}"/>'
+    body += '<circle cx="62" cy="91" r="4" fill="#E63946"/>'
+    body += '<circle cx="77" cy="91" r="4" fill="#FFC857"/>'
+    body += '<circle cx="92" cy="91" r="4" fill="#245BDB"/>'
     body += txt(118, 96, "~/prabhjot/profile.cpp", 11, MUTED, 500, "mono")
     lines = [
         (126, [(GREEN, "struct "), (FG, "Developer"), (GREEN, " {")], 18),
@@ -90,17 +90,17 @@ def render_whoami(fonts):
     for y, parts, size in lines:
         body += code_line(y, parts, size)
     if not STATIC:
-        body += '<circle cx="908" cy="92" r="5" fill="{GREEN}"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>'
+        body += '<circle cx="908" cy="92" r="5" fill="#E63946"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>'
     write("whoami.svg", body, 365, 0.35, fonts)
 
 def render_journey(fonts):
     body = txt(45, 48, "THE JOURNEY SO FAR", 15, GREEN, 700, "mono")
     body += txt(955, 48, "01 → 06  /  STILL IN PROGRESS", 11, MUTED, 500, "mono")
     body += '<defs><path id="journey-route" d="M175 91 H825 V281 H175"/></defs>'
-    body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="{ROYAL}" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 9"/>'
+    body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="#245BDB" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 9"/>'
     if not STATIC:
-        body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="{GREEN}" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 210" opacity=".95"><animate attributeName="stroke-dashoffset" values="0;-696" dur="8s" repeatCount="indefinite"/></path>'
-        body += '<circle r="6" fill="{FG}" stroke="{GREEN}" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#journey-route"/></animateMotion></circle>'
+        body += '<path d="M175 91 H825 V281 H175" fill="none" stroke="#E63946" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 210" opacity=".95"><animate attributeName="stroke-dashoffset" values="0;-696" dur="8s" repeatCount="indefinite"/></path>'
+        body += '<circle r="6" fill="#F3F6FF" stroke="#E63946" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#journey-route"/></animateMotion></circle>'
 
     milestones = [
         ("01", "FOUNDATIONS", ["C, C++, DSA and problem solving", "built through regular practice,", "debugging and learning by doing."]),
@@ -121,15 +121,15 @@ def render_journey(fonts):
     for i, (x, y, cx, cy, item) in enumerate(placements):
         number, title, desc = item
         body += rect(x, y, 300, 145, PANEL, 13, EDGE)
-        body += f'<rect x="{x+1}" y="{y+1}" width="298" height="4" rx="2" fill="{GREEN}"/>'
+        body += f'<rect x="{x+1}" y="{y+1}" width="298" height="4" rx="2" fill="#E63946"/>'
         body += txt(x+18, y+34, number, 13, GREEN, 700, "mono")
         body += txt(x+62, y+34, title, 14, FG, 700)
         for j, line in enumerate(desc):
             body += txt(x+18, y+70+j*22, line, 12, MUTED, 400)
-        body += f'<circle cx="{cx}" cy="{cy}" r="13" fill="{PANEL}" stroke="{GREEN}" stroke-width="2"/>'
+        body += f'<circle cx="{cx}" cy="{cy}" r="13" fill="#151B38" stroke="#E63946" stroke-width="2"/>'
         body += txt(cx-9, cy+4, number, 9, FG, 700, "mono")
         if not STATIC:
-            body += f'<circle cx="{cx}" cy="{cy}" r="16" fill="none" stroke="{GREEN}" stroke-width="1.5" opacity="0"><animate attributeName="r" values="13;22;13" dur="3.6s" begin="{i*0.42:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3.6s" begin="{i*0.42:.2f}s" repeatCount="indefinite"/></circle>'
+            body += f'<circle cx="{cx}" cy="{cy}" r="16" fill="none" stroke="#E63946" stroke-width="1.5" opacity="0"><animate attributeName="r" values="13;22;13" dur="3.6s" begin="{i*0.42:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3.6s" begin="{i*0.42:.2f}s" repeatCount="indefinite"/></circle>'
     write("journey.svg", body, 475, 0.55, fonts)
 
 def main():
@@ -144,14 +144,14 @@ def main():
     # motto appear as if it is being typed, one character at a time.
     terminal = (
       rect(76,158,520,58,PANEL,12,EDGE)
-      + '<circle cx="96" cy="174" r="3.5" fill="{GREEN}"/>'
-      + '<circle cx="109" cy="174" r="3.5" fill="{GOLD}"/>'
-      + '<circle cx="122" cy="174" r="3.5" fill="{ROYAL}"/>'
+      + '<circle cx="96" cy="174" r="3.5" fill="#E63946"/>'
+      + '<circle cx="109" cy="174" r="3.5" fill="#FFC857"/>'
+      + '<circle cx="122" cy="174" r="3.5" fill="#245BDB"/>'
       + txt(142,179,"~/ideas",11,MUTED,500,"mono")
-      + '<text x="96" y="201" font-size="16" fill="{GOLD}" font-weight="600" class="mono">$</text>'
+      + '<text x="96" y="201" font-size="16" fill="#FFC857" font-weight="600" class="mono">$</text>'
       + '<defs><clipPath id="typed-line"><rect x="116" y="183" width="0" height="23"><animate attributeName="width" values="0;352;352;0" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/></rect></clipPath></defs>'
-      + '<text x="116" y="201" font-size="16" fill="{FG}" font-weight="600" class="mono" clip-path="url(#typed-line)">A man can die, but not his ideas.</text>'
-      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="{GREEN}"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
+      + '<text x="116" y="201" font-size="16" fill="#F3F6FF" font-weight="600" class="mono" clip-path="url(#typed-line)">A man can die, but not his ideas.</text>'
+      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="#E63946"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
     )
     hero = (
       rect(35,39,7,240,GREEN,4,GREEN)
@@ -177,7 +177,7 @@ def main():
     body=txt(45,55,"CONTRIBUTION ACTIVITY",15,GREEN,700,"mono")+txt(45,105,f"{total:,}",38,FG,700)+txt(45,137,"contributions · last 12 months",15,MUTED)+txt(355,105,str(streak(days)),38,FG,700)+txt(355,137,"day streak",15,MUTED)+txt(570,105,str(active),38,FG,700)+txt(570,137,"active days",15,MUTED)+txt(790,105,best.get("date","—"),22,FG,700)+txt(790,137,"busiest day",15,MUTED)
     for i,m in enumerate(months):
       x=55+i*76; val=monthly[m]; bar=max(4,70*val/maxv)
-      body+=f'<rect x="{x}" y="{224-bar}" width="38" height="{bar}" rx="5" fill="{GREEN}" opacity=".85"/>'
+      body+=f'<rect x="{x}" y="{224-bar}" width="38" height="{bar}" rx="5" fill="#E63946" opacity=".85"/>'
       body+=txt(x-4,248,m[5:],11,MUTED,400,"mono")
     if not total: body+=txt(45,195,"Contribution counts currently unavailable or zero in source data.",14,MUTED)
     write("contributions.svg",body,275,0.5,fonts)
@@ -195,8 +195,8 @@ def main():
         opacity=.12 if val==0 else min(.95,.35+.15*val)
         peak=min(.98,max(.58,opacity+.48))
         pulse="" if STATIC else f'<animate class="smil" attributeName="opacity" values="{opacity:.2f};{peak:.2f};{opacity:.2f}" keyTimes="0;.16;1" dur="5.2s" begin="{col*.075+row*.10:.2f}s" repeatCount="indefinite"/>'
-        body+=f'<rect x="{45+col*13}" y="{85+row*17}" width="10" height="13" rx="3" fill="{GREEN}" opacity="{opacity:.2f}"><title>{d.isoformat()}: {val} contributions</title>{pulse}</rect>'
-    body+=txt(45,235,"LESS",11,MUTED)+''.join(f'<rect x="{90+i*17}" y="224" width="12" height="12" rx="3" fill="{GREEN}" opacity="{v}"/>' for i,v in enumerate([.12,.35,.55,.75,.95]))+txt(190,235,"MORE",11,MUTED)
+        body+=f'<rect x="{45+col*13}" y="{85+row*17}" width="10" height="13" rx="3" fill="#E63946" opacity="{opacity:.2f}"><title>{d.isoformat()}: {val} contributions</title>{pulse}</rect>'
+    body+=txt(45,235,"LESS",11,MUTED)+''.join(f'<rect x="{90+i*17}" y="224" width="12" height="12" rx="3" fill="#E63946" opacity="{v}"/>' for i,v in enumerate([.12,.35,.55,.75,.95]))+txt(190,235,"MORE",11,MUTED)
     write("contribution-graph.svg",body,260,1.4,fonts)
     print("Rendered",len(list(OUT.glob("*.svg"))),"SVG cards ("+("static" if STATIC else "animated")+")")
 if __name__=="__main__": main()
