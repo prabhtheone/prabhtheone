@@ -1,97 +1,71 @@
-<div align="center">
+# Prabhjot Singh
 
-<img src="./cards/hero.svg" width="100%" alt="Prabhjot Singh — developer profile hero" />
-<img src="./cards/ticker.svg" width="100%" alt="C, C++, Python, open source and engineering" />
+First-year B.Tech CSE student at **IK Gujral Punjab Technical University, Main Campus, Kapurthala**.
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=FFC857&center=true&vCenter=true&width=760&height=42&lines=Building+one+mission+at+a+time;Learning+C%2B%2B+and+computer+science;Reading+code%2C+debugging+and+testing;Contributing+to+open+source" alt="Building, learning, debugging and contributing" />
-</a>
+I build in **C**, test what I build, and am learning **C++ and DSA** while working toward contributing to C/C++ systems software.
 
-<a href="https://github.com/prabhtheone"><img src="./cards/github.svg" width="32.5%" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/prabhjot-singh-6aa788432"><img src="./cards/linkedin.svg" width="32.5%" alt="LinkedIn" /></a>
-<a href="https://prabhtheone.vercel.app"><img src="./cards/portfolio.svg" width="32.5%" alt="Portfolio" /></a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/prabhjot-singh-6aa788432) · [Repositories](https://github.com/prabhtheone?tab=repositories) · [Portfolio](https://prabhtheone.vercel.app)
 
 ---
 
 ## About
 
-First-year B.Tech CSE student at **IK Gujral Punjab Technical University (Main Campus), Kapurthala**. I build in C, practise debugging and testing, and am learning C++ and data structures while exploring systems software and open-source codebases.
+| | |
+|---|---|
+| Study | B.Tech CSE · Year 1 |
+| Primary language | C |
+| Learning | Pointers, dynamic memory, file I/O, C++, STL and DSA |
+| Also used | Python, TensorFlow/Keras, React and Tailwind |
+| Tools | Git, GitHub Actions, VS Code and CMake |
+| Location | Kapurthala, Punjab, India |
 
-**Primary:** C · **Learning:** C++, STL, DSA · **Also used:** Python, TensorFlow/Keras, React  
-**Tools:** Git, GitHub Actions, VS Code, CMake
+## Featured projects
 
-## Featured work
+### [Banking System](https://github.com/prabhtheone/banking-system) · C
 
-### [Banking System — C](https://github.com/prabhtheone/banking-system)
+A terminal-based banking simulation with account operations, input validation, transaction history and binary-file persistence.
 
-A terminal banking simulation covering account operations, input validation, transaction history and binary-file persistence.
+**Testing:** Regression tests, a Makefile test target and GitHub Actions CI.
 
-[![CI](https://github.com/prabhtheone/banking-system/actions/workflows/ci.yml/badge.svg)](https://github.com/prabhtheone/banking-system/actions/workflows/ci.yml)
+### [Crop-AI](https://github.com/prabhtheone/Crop-AI) · Python, TensorFlow/Keras
 
-**Proof:** Regression tests, a Makefile test target, and CI checks.  
-**Next:** Replace plaintext PIN storage with a proper password-hashing approach and make file updates more resilient to interrupted writes.
+An image-classification project that identifies **Banana, Guava, Maize, Rice and Wheat**. A separate quality-classification stage grades **Guava only** as A, B, C or Reject.
 
-### [Crop-AI — TensorFlow / Keras](https://github.com/prabhtheone/Crop-AI)
+**Focus:** Inference, tests and documenting model results and reproducibility limits.
 
-A two-stage image-classification project: classify Banana, Guava, Maize, Rice or Wheat; if the prediction is Guava and meets the confidence threshold, run a Guava quality classifier (A/B/C/Reject).
+### [Ledger — FinTech UI demo](https://github.com/prabhtheone/ledger-fintech-demo) · React, JavaScript
 
-[![CI](https://github.com/prabhtheone/Crop-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/prabhtheone/Crop-AI/actions/workflows/ci.yml)
+A browser-based demo for wallet, payment, budgeting, merchant and admin workflows. All financial actions are simulated; there is no real-money movement or backend.
 
-**Proof:** Inference script, dependency-light unit tests and CI. The repository README documents the reported model results and their reproducibility limits.  
-**Next:** Publish a reproducible training/evaluation pipeline and dataset documentation.
-
-### [Ledger — FinTech UI demo](https://github.com/prabhtheone/ledger-fintech-demo)
-
-A browser-only React demo for wallet, payments, budgeting, merchant and admin workflows. All financial actions are simulated; it does not move real money.
-
-**[Live demo](https://prabhtheone.github.io/ledger-fintech-demo/)** · **[Source](https://github.com/prabhtheone/ledger-fintech-demo)**  
-**Proof:** Public browser demo with no backend or API-key setup.  
-**Next:** Add automated browser tests and improve keyboard accessibility.
+[Live demo](https://prabhtheone.github.io/ledger-fintech-demo/)
 
 ### [FirstPR-AI](https://github.com/prabhtheone/FirstPR-AI)
 
-A beginner-focused mentor concept for understanding issues, exploring codebases, planning tests and preparing reviewable contributions.
-
-**Next:** Keep validating the workflow against real beginner contribution tasks and document what works.
-
-## Other work
-
-- [CivicBin AI](https://github.com/prabhtheone/CivicBin-AI) — documentation-stage design for evidence-led review of possible waste-disposal incidents. **Not yet a runnable application.**
-- [OmniRoute](https://github.com/prabhtheone/OmniRoute) — a codebase I’m exploring and learning from.
-- [Future AGI](https://github.com/prabhtheone/future-agi) — project work and experiments.
+A beginner-focused project concept for understanding issues, exploring codebases, planning tests and preparing reviewable contributions.
 
 ## Open-source activity
 
-I’m learning to contribute by reading surrounding code, reproducing issues, writing focused changes and testing before submitting.
+I’m learning to contribute by reading surrounding code, reproducing issues, making focused changes and testing them.
 
-- [Merged PR #1 — first-contributions](https://github.com/prabhtheone/first-contributions/pull/1): added funding information for the project.
+- [Merged PR #1 — first-contributions](https://github.com/prabhtheone/first-contributions/pull/1): added funding information.
+- I’m exploring larger C/C++ codebases and looking for well-scoped issues where I can make useful contributions.
 
-I’ll add upstream project entries here when there is a specific issue, pull request or merged change to link. Forking a repository alone is not counted as an upstream contribution.
+I count upstream work when there is a specific issue or pull request to link. A fork by itself is not an upstream contribution.
 
 ## Current learning path
 
-<img src="./cards/journey.svg" width="100%" alt="Learning path from programming foundations to systems and open source" />
-
-C fundamentals → C++ and STL → DSA and problem solving → systems programming → open-source contributions.
+- [x] C fundamentals and a project with tests and CI
+- [ ] Pointers, structs and dynamic memory
+- [ ] File handling and memory-safety tools (ASan, UBSan, Valgrind)
+- [ ] C++ fundamentals, OOP and STL
+- [ ] Data structures and algorithms
+- [ ] More reviewed and merged open-source contributions
 
 ## Recognition
 
-- **Top 5 — NIT Jalandhar** (all-participants category).
-- **Campus Ambassador — Tata Imagination Challenge.**
-
-## GitHub activity
-
-<div align="center">
-<img src="./cards/contribution-graph.svg" width="100%" alt="GitHub contribution calendar" />
-</div>
+- **Top 5 — NIT Jalandhar** (all-participants category)
+- **Campus Ambassador — Tata Imagination Challenge**
 
 ---
 
-<div align="center">
-<a href="https://github.com/prabhtheone"><img src="https://img.shields.io/badge/GitHub-prabhtheone-E63946?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/prabhjot-singh-6aa788432"><img src="https://img.shields.io/badge/LinkedIn-Connect-245BDB?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn profile" /></a>
-<a href="https://prabhtheone.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6937B8?style=for-the-badge&logo=vercel&logoColor=FFC857" alt="Portfolio website" /></a>
-<sub>Whatever it takes. One commit at a time. ⚡</sub>
-</div>
+*Understand. Build. Test. Contribute.*
