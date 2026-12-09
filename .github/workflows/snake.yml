@@ -1,4 +1,4 @@
-name: Generate snake contribution graph
+name: Generate monochrome snake contribution graph
 
 on:
   schedule:
@@ -19,13 +19,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate Snake contribution graph
+      - name: Generate black and white contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#000000&color_dots=#FFFFFF,#E6E6E6,#BDBDBD,#777777,#000000
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FFFFFF&color_dots=#000000,#333333,#666666,#AAAAAA,#FFFFFF
 
       - name: Publish generated graph
         uses: crazy-max/ghaction-github-pages@v3.1.0
