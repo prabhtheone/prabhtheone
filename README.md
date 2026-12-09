@@ -26,7 +26,7 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 | **Engineering** | Git, GitHub Actions, CMake, testing, debugging |
 | **ML** | TensorFlow, Keras, computer vision |
 | **Web** | React, JavaScript, Tailwind CSS |
-```
+
 
 ## Featured work
 
