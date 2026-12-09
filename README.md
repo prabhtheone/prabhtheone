@@ -50,7 +50,7 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 ## Contribution graph
 
 <p align="center">
-  <img src="github-isometric.svg" alt="Black and white 3D contribution calendar" width="100%" />
+  <img src="github-isometric.svg?v=2" alt="Black and white 3D contribution calendar" width="100%" />
 </p>
 
 <picture>
