@@ -1,4 +1,4 @@
-```html
+
 <p align="center">
   <img src="cards/hero.svg" alt="Prabhjot Singh — CSE Developer" width="100%" />
 </p>
