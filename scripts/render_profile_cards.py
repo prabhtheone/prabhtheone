@@ -193,10 +193,12 @@ def main():
       for d in dates:
         col=(d-start).days//7; row=d.weekday(); val=by[d]
         opacity=.12 if val==0 else min(.95,.35+.15*val)
+        level = 0 if val == 0 else 1 if val < 2 else 2 if val < 4 else 3 if val < 7 else 4
+        cell_color = [BG, ROYAL, BLUE, GREEN, GOLD][level]
         peak=min(.98,max(.58,opacity+.48))
         pulse="" if STATIC else f'<animate class="smil" attributeName="opacity" values="{opacity:.2f};{peak:.2f};{opacity:.2f}" keyTimes="0;.16;1" dur="5.2s" begin="{col*.075+row*.10:.2f}s" repeatCount="indefinite"/>'
-        body+=f'<rect x="{45+col*13}" y="{85+row*17}" width="10" height="13" rx="3" fill="#E63946" opacity="{opacity:.2f}"><title>{d.isoformat()}: {val} contributions</title>{pulse}</rect>'
-    body+=txt(45,235,"LESS",11,MUTED)+''.join(f'<rect x="{90+i*17}" y="224" width="12" height="12" rx="3" fill="#E63946" opacity="{v}"/>' for i,v in enumerate([.12,.35,.55,.75,.95]))+txt(190,235,"MORE",11,MUTED)
+        body+=f'<rect x="{45+col*13}" y="{85+row*17}" width="10" height="13" rx="3" fill="{cell_color}" opacity="{opacity:.2f}"><title>{d.isoformat()}: {val} contributions</title>{pulse}</rect>'
+    body+=txt(45,235,"LESS",11,MUTED)+''.join(f'<rect x="{90+i*17}" y="224" width="12" height="12" rx="3" fill="{[BG, ROYAL, BLUE, GREEN, GOLD][i]}" opacity="{v}"/>' for i,v in enumerate([.12,.35,.55,.75,.95]))+txt(190,235,"MORE",11,MUTED)
     write("contribution-graph.svg",body,260,1.4,fonts)
     print("Rendered",len(list(OUT.glob("*.svg"))),"SVG cards ("+("static" if STATIC else "animated")+")")
 if __name__=="__main__": main()
