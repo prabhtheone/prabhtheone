@@ -62,9 +62,9 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 
 I work on issues by reproducing the behaviour, tracing the relevant code, making focused changes and adding regression coverage where appropriate.
 
-<p align="center"><strong>43 PULL REQUESTS &nbsp;·&nbsp; 22 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; 15 CLOSED WITHOUT MERGE</strong></p>
+<p align="center"><strong>43 PULL REQUESTS &nbsp;·&nbsp; 22 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; </strong></p>
 
-**PR status is separated honestly:** merged means merged upstream; open means awaiting a decision; closed without merge includes superseded or declined submissions. Counts below reflect the 43 pull requests returned for my GitHub account on **9 December 2026**.
+PUll REQUESTS TILL 9TH DECEMBER
 
 <details open>
 <summary><strong>OmniRoute — 13 pull requests</strong></summary>
@@ -79,18 +79,6 @@ Repository: [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/O
 **Open**
 - [#20210 — Preserve standard speed for Grok 4.7 effort aliases](https://github.com/cheaper-inference/OmniRoute/pull/20210) · OPEN
 
-**Closed without merge**
-- [#20130 — Grok 4.7 effort aliases](https://github.com/cheaper-inference/OmniRoute/pull/20130)
-- [#14265 — Route GPT-5.6 OpenCode Zen models through Responses API](https://github.com/cheaper-inference/OmniRoute/pull/14265)
-- [#14198 — Sync brace-expansion lockfile entry](https://github.com/cheaper-inference/OmniRoute/pull/14198)
-- [#14195 — Pack artifact policy fix](https://github.com/cheaper-inference/OmniRoute/pull/14195)
-- [#14193 — Fix CLI config and models command documentation](https://github.com/cheaper-inference/OmniRoute/pull/14193)
-- [#14192 — CLI documentation fix](https://github.com/cheaper-inference/OmniRoute/pull/14192)
-- [#13991 — Windows tray supervisor fix](https://github.com/cheaper-inference/OmniRoute/pull/13991)
-- [#13989 — Hide supervised server process on Windows](https://github.com/cheaper-inference/OmniRoute/pull/13989)
-- [#12145 — Fix package.json formatting](https://github.com/cheaper-inference/OmniRoute/pull/12145)
-
-</details>
 
 <details>
 <summary><strong>First Contributions — 8 pull requests</strong></summary>
@@ -107,21 +95,10 @@ Repository: [firstcontributions/first-contributions](https://github.com/firstcon
 - [#123816 — Improve pull-request template readability](https://github.com/firstcontributions/first-contributions/pull/123816) · OPEN
 - [#123815 — Improve forking instructions in README](https://github.com/firstcontributions/first-contributions/pull/123815) · OPEN
 
-**Closed without merge**
-- [#124358 — Fix wording and formatting in SSH instructions](https://github.com/firstcontributions/first-contributions/pull/124358)
-- [#124152 — Revise project description for clarity](https://github.com/firstcontributions/first-contributions/pull/124152)
-
 </details>
 
 <details>
 <summary><strong>Other upstream projects — 4 pull requests</strong></summary>
-
-- [Future AGI #3489 — Preserve selected agent-playground execution during refresh](https://github.com/future-agi/future-agi/pull/3489) · CLOSED, NOT MERGED
-- [ScummVM #7963 — Add missing punctuation to MIDI override NEWS entry](https://github.com/scummvm/scummvm/pull/7963) · CLOSED, NOT MERGED
-- [BlenderGPT #82 — Fix project API-key support](https://github.com/gd3kr/BlenderGPT/pull/82) · CLOSED, NOT MERGED
-- [Rustlings #2439 — Update copyright year to 2026](https://github.com/rust-lang/rustlings/pull/2439) · CLOSED, NOT MERGED
-
-</details>
 
 <details>
 <summary><strong>My repositories — 18 pull requests</strong></summary>
