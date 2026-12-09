@@ -1,4 +1,4 @@
-name: Generate GitHub metrics
+name: Generate monochrome GitHub metrics
 
 on:
   schedule:
@@ -8,12 +8,12 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   metrics:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
     steps:
       - name: Generate 3D isometric contribution calendar
         uses: lowlighter/metrics@latest
@@ -27,6 +27,7 @@ jobs:
           config_display: large
           config_padding: 6%
           config_timezone: Asia/Kolkata
+          config_theme: github-dark
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
@@ -53,3 +54,56 @@ jobs:
           plugin_topics: yes
           plugin_topics_sort: stars
           plugin_topics_limit: 10
+
+      - name: Check out latest generated files
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Recolor isometric calendar to black, white and greyscale
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          path = Path("github-isometric.svg")
+          svg = path.read_text(encoding="utf-8")
+          colors = {
+              "#7f00ff": "#FFFFFF",
+              "#a933ff": "#EEEEEE",
+              "#007fff": "#CCCCCC",
+              "#00ff7f": "#AAAAAA",
+              "#ff0": "#888888",
+              "#ff7f00": "#555555",
+              "red": "#333333",
+              "#777": "#DDDDDD",
+              "#0366d6": "#FFFFFF",
+              "#959da5": "#AAAAAA",
+              "#ebedf0": "#111111",
+              "#9be9a8": "#333333",
+              "#40c463": "#555555",
+              "#30a14e": "#888888",
+              "#216e39": "#CCCCCC",
+              "#ffee4a": "#333333",
+              "#ffc501": "#555555",
+              "#fe9600": "#888888",
+              "#03001c": "#111111",
+              "#0a3069": "#333333",
+              "#0969da": "#555555",
+              "#54aeff": "#888888",
+              "#b6e3ff": "#CCCCCC",
+          }
+          for old, new in colors.items():
+              svg = svg.replace(old, new).replace(old.upper(), new)
+          path.write_text(svg, encoding="utf-8")
+          PY
+
+      - name: Commit monochrome calendar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-isometric.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: recolor isometric contribution calendar monochrome [skip ci]"
+            git push
+          fi
