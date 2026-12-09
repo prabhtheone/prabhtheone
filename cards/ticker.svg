@@ -4,10 +4,10 @@
 <rect x="1" y="1" width="998" height="74" rx="18" fill="#070D16" stroke="#243B55"/>
 <rect x="1" y="1" width="5" height="74" rx="2.5" fill="url(#g)"/>
 <g fill="#EAF2F8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">
-<text x="105" y="44">C / C++</text><circle cx="190" cy="38" r="3" fill="#E63946"/>
-<text x="278" y="44">Python</text><circle cx="365" cy="38" r="3" fill="#FFC857"/>
-<text x="453" y="44">Problem Solving</text><circle cx="558" cy="38" r="3" fill="#6937B8"/>
-<text x="645" y="44">Git &amp; GitHub</text><circle cx="736" cy="38" r="3" fill="#24C8FF"/>
-<text x="821" y="44">Debugging</text><circle cx="900" cy="38" r="3" fill="#FF6B8A"/>
+<text x="105" y="44">C / C++</text><circle cx="190" cy="38" r="3" fill="#36BFFA"/>
+<text x="278" y="44">Python</text><circle cx="365" cy="38" r="3" fill="#36BFFA"/>
+<text x="453" y="44">Problem Solving</text><circle cx="558" cy="38" r="3" fill="#36BFFA"/>
+<text x="645" y="44">Git &amp; GitHub</text><circle cx="736" cy="38" r="3" fill="#36BFFA"/>
+<text x="821" y="44">Debugging</text><circle cx="900" cy="38" r="3" fill="#36BFFA"/>
 <text x="955" y="44">Open Source</text>
 </g></svg>
