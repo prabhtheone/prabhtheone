@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cards/mono-hero.svg" alt="Prabhjot Singh — CSE Developer" width="100%" />
+  <img src="cards/hero.svg" alt="Prabhjot Singh — CSE Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -45,6 +45,18 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
   A beginner-focused project for understanding issues, exploring codebases, planning tests and preparing reviewable contributions.
 - **[Programs of C](https://github.com/prabhtheone/programs-of-c)**  
   Topic-organized C practice with build/debug guidance and automated syntax checks.
+
+## Contribution graph
+
+<p align="center">
+  <img src="github-isometric.svg" alt="Black and white 3D contribution calendar" width="100%" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhtheone/prabhtheone/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhtheone/prabhtheone/output/github-contribution-grid-snake.svg" />
+  <img alt="Black and white GitHub contribution snake" src="https://raw.githubusercontent.com/prabhtheone/prabhtheone/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 ## Open-source work
 
