@@ -105,9 +105,9 @@ I'm a B.Tech Computer Science student learning by building, breaking, debugging 
 
 <div align="center">
 
-<a href="https://github.com/prabhtheone"><img src="https://img.shields.io/badge/GitHub-prabhtheone-243B55?style=for-the-badge&logo=github&logoColor=EAF2F8" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/prabhjot-singh-6aa788432"><img src="https://img.shields.io/badge/LinkedIn-Connect-243B55?style=for-the-badge&logo=linkedin&logoColor=36BFFA" alt="LinkedIn profile" /></a>
-<a href="https://prabhtheone.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-243B55?style=for-the-badge&logo=vercel&logoColor=D6AD60" alt="Portfolio website" /></a>
+<a href="https://github.com/prabhtheone"><img src="https://img.shields.io/badge/GitHub-prabhtheone-E63946?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub profile" /></a>
+<a href="https://www.linkedin.com/in/prabhjot-singh-6aa788432"><img src="https://img.shields.io/badge/LinkedIn-Connect-245BDB?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn profile" /></a>
+<a href="https://prabhtheone.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6937B8?style=for-the-badge&logo=vercel&logoColor=FFC857" alt="Portfolio website" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=115&color=0:090B1F,20:245BDB,45:6937B8,70:E63946,100:FFC857" width="100%" alt="" />
 
