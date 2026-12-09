@@ -10,8 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "cards"
 DATA = ROOT / "data" / "contributions.json"
 STATIC = os.getenv("STATIC", "0") == "1"
-BG, PANEL, EDGE, FG, MUTED, GREEN, BLUE = "#090B1F", "#151B38", "#6937B8", "#F3F6FF", "#A9B5D4", "#E63946", "#24C8FF"
-GOLD, ROSE, ROYAL, DEEP = "#FFC857", "#FF6B8A", "#245BDB", "#24124D"
+BG, PANEL, EDGE, FG, MUTED, GREEN, BLUE = "#090909", "#151515", "#555555", "#FFFFFF", "#B8B8B8", "#FFFFFF", "#B8B8B8"
+GOLD, ROSE, ROYAL, DEEP = "#777777", "#999999", "#D0D0D0", "#202020"
 REPOS = [
  ("CivicBin AI", "civicbin-ai", "Python · Vision workflow", "Documentation-first, evidence-led video review workflow with human verification."),
  ("Crop AI", "crop-ai", "TensorFlow · Computer vision", "Two-stage classifier for five crops, with additional Guava quality grading."),
@@ -144,14 +144,14 @@ def main():
     # motto appear as if it is being typed, one character at a time.
     terminal = (
       rect(76,158,520,58,PANEL,12,EDGE)
-      + '<circle cx="96" cy="174" r="3.5" fill="#E63946"/>'
-      + '<circle cx="109" cy="174" r="3.5" fill="#FFC857"/>'
-      + '<circle cx="122" cy="174" r="3.5" fill="#245BDB"/>'
+      + '<circle cx="96" cy="174" r="3.5" fill="#FFFFFF"/>'
+      + '<circle cx="109" cy="174" r="3.5" fill="#999999"/>'
+      + '<circle cx="122" cy="174" r="3.5" fill="#666666"/>'
       + txt(142,179,"~/ideas",11,MUTED,500,"mono")
-      + '<text x="96" y="201" font-size="16" fill="#FFC857" font-weight="600" class="mono">$</text>'
+      + '<text x="96" y="201" font-size="16" fill="#FFFFFF" font-weight="600" class="mono">$</text>'
       + '<defs><clipPath id="typed-line"><rect x="116" y="183" width="0" height="23"><animate attributeName="width" values="0;352;352;0" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/></rect></clipPath></defs>'
       + '<text x="116" y="201" font-size="16" fill="#F3F6FF" font-weight="600" class="mono" clip-path="url(#typed-line)">A man can die, but not his ideas.</text>'
-      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="#E63946"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
+      + '<rect x="116" y="185" width="2" height="19" rx="1" fill="#FFFFFF"><animate attributeName="x" values="116;468;468;116" keyTimes="0;0.72;0.9;1" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="4.8s" repeatCount="indefinite"/></rect>'
     )
     hero = (
       rect(35,39,7,240,GREEN,4,GREEN)
