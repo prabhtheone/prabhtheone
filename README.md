@@ -50,9 +50,7 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 
 I work on issues by reproducing the behaviour, tracing the relevant code, making focused changes and adding regression coverage where appropriate.
 
-<p align="center">
-  <img src="cards/mono-hero.svg" alt="43 pull requests: 22 merged, 6 open, 15 closed without merge" width="100%" />
-</p>
+<p align="center"><strong>43 PULL REQUESTS &nbsp;·&nbsp; 22 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; 15 CLOSED WITHOUT MERGE</strong></p>
 
 **PR status is separated honestly:** merged means merged upstream; open means awaiting a decision; closed without merge includes superseded or declined submissions. Counts below reflect the 43 pull requests returned for my GitHub account on **9 December 2026**.
 
