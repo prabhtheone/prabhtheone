@@ -17,14 +17,13 @@
 
 I'm a first-year **B.Tech Computer Science student at IK Gujral Punjab Technical University, Main Campus, Kapurthala**.
 
-I build primarily with **C**, explore **C++ and Python**, and enjoy understanding how software works beneath the surface. My focus is on writing maintainable code, debugging carefully, adding tests, and contributing useful changes to open-source projects.
+I build with **C and Python**, am learning **C++ and DSA**, and enjoy understanding how software works beneath the surface. I focus on maintainable code, careful debugging, testing, and useful open-source contributions.
 
-| Focus | What I'm working with |
+| Focus | Current toolkit |
 |:---|:---|
-| **Core** | C, C++, Python |
-| **Learning** | Pointers, memory management, STL, DSA, systems programming |
-| **Engineering** | Git, GitHub Actions, CMake, testing, debugging |
-| **ML** | TensorFlow, Keras, computer vision |
+| **Working with** | C, Python, Git, GitHub Actions |
+| **Currently learning** | C++, pointers, memory management, STL, DSA, systems programming |
+| **Exploring** | TensorFlow, Keras, computer vision |
 | **Web** | React, JavaScript, Tailwind CSS |
 
 
@@ -64,9 +63,9 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 
 I work on issues by reproducing the behaviour, tracing the relevant code, making focused changes and adding regression coverage where appropriate.
 
-<p align="center"><strong>43 PULL REQUESTS &nbsp;·&nbsp; 22 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; </strong></p>
+<p align="center"><strong>44 PULL REQUESTS &nbsp;·&nbsp; 23 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; 15 CLOSED WITHOUT MERGE</strong></p>
 
-PUll REQUESTS TILL 9TH DECEMBER
+<sub>GitHub search verified · 9 December 2026 · includes personal and upstream repositories</sub>
 
 <details open>
 <summary><strong>OmniRoute — 13 pull requests</strong></summary>
