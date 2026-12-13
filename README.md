@@ -63,12 +63,12 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
 
 I work on issues by reproducing the behaviour, tracing the relevant code, making focused changes and adding regression coverage where appropriate.
 
-<p align="center"><strong>44 PULL REQUESTS &nbsp;·&nbsp; 23 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; 15 CLOSED WITHOUT MERGE</strong></p>
+<p align="center"><strong>45 PULL REQUESTS &nbsp;·&nbsp; 24 MERGED &nbsp;·&nbsp; 6 OPEN &nbsp;·&nbsp; 15 CLOSED WITHOUT MERGE</strong></p>
 
 <sub>GitHub search verified · 9 December 2026 · includes personal and upstream repositories</sub>
 
 <details open>
-<summary><strong>OmniRoute — 13 pull requests</strong></summary>
+<summary><strong>OmniRoute —  14 pull requests</strong></summary>
 
 Repository: [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 
@@ -76,9 +76,7 @@ Repository: [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/O
 - [#14812 — Prevent `omniroute serve` crash when the port is free on macOS](https://github.com/cheaper-inference/OmniRoute/pull/14812) · MERGED
 - [#14117 — Fix Kimi K2.8 vision handling](https://github.com/cheaper-inference/OmniRoute/pull/14117) · MERGED
 - [#13992 — Hide supervised server console on Windows](https://github.com/cheaper-inference/OmniRoute/pull/13992) · MERGED
-
-**Open**
-- [#20210 — Preserve standard speed for Grok 4.7 effort aliases](https://github.com/cheaper-inference/OmniRoute/pull/20210) · OPEN
+- [#20210 — Preserve standard speed for Grok 4.7 effort aliases](https://github.com/cheaper-inference/OmniRoute/pull/20210) · MERGED
 
 
 <details>
