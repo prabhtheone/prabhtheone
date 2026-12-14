@@ -15,7 +15,7 @@
 
 - First-year **Computer Science & Engineering** student at **IKGPTU Main Campus**
 - **Open-Source Contributor** · **Software Developer** · **AI/ML Explorer**
-- Working with **C · C++ · Python · JavaScript**
+- Working with **C · C++ · Python **
 - Building **CivicBin AI** · **Crop-AI** · **Foundyou**
 - Developing **SecureHTTPScope** · **Banking System** · **CrashLab**
 - Interested in **Systems Programming · Cybersecurity · Artificial Intelligence**
