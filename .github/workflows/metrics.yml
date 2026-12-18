@@ -1,8 +1,6 @@
 name: Generate monochrome GitHub contribution calendar
 
 on:
-  schedule:
-    - cron: "0 18 * * *"
   workflow_dispatch:
   push:
     branches:
