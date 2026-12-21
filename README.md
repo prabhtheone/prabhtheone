@@ -58,6 +58,11 @@ I build primarily with **C**, explore **C++ and Python**, and enjoy understandin
   <a href="https://github.com/cheaper-inference/OmniRoute"><img src="cards/omniroute.svg" width="49%" alt="OmniRoute open-source contribution card" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/prabhtheone/httpscope"><img src="cards/httpscope.svg" width="49%" alt="SecureHTTPScope project card" /></a>
+  <a href="https://github.com/prabhtheone/https-scope-repo"><img src="cards/httpscope-ml.svg" width="49%" alt="HTTPScope standalone ML starter card" /></a>
+</p>
+
 ### More projects
 
 - **[Ledger — FinTech UI demo](https://github.com/prabhtheone/ledger-fintech-demo)** · [Live demo](https://prabhtheone.github.io/ledger-fintech-demo/)  
