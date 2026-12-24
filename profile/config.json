@@ -1,0 +1,36 @@
+{
+  "username": "prabhtheone",
+  "displayName": "Prabhjot",
+  "fullName": "Prabhjot Singh",
+  "heroText": "PRABHJOT",
+  "role": "Computer Science Student | Software Developer | Open-Source Contributor",
+  "location": "Moga, Punjab, India",
+  "focus": "Open-source development, C/C++, Git, GitHub and contributing to established projects.",
+  "started": 2024,
+  "photo": "profile/photo.jpg",
+  "themes": {
+    "light": { "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "sq": ["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"], "face": ["#F7C6BF","#F3A79E","#F08A80","#E95450","#E1141A","#BD0F15","#9A0B10"] },
+    "dark": { "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "sq": ["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"], "face": ["#3A0C10","#5A0D12","#7A1015","#9A1218","#E1141A","#FF5A5E","#FFA3A5"] }
+  },
+  "about": [
+    { "ref": "HEAD -> main", "date": "Dec 2026", "text": "Building software projects and contributing to open-source repositories." },
+    { "ref": "Learning", "date": "2026", "text": "Improving C++, DSA, debugging, Git and understanding production-level codebases." },
+    { "ref": "Shipped", "date": "2026", "text": "Built HTTPScope, CivicBin AI, Crop-AI, Banking System and contributed to OmniRoute." },
+    { "ref": "Started", "date": "2024", "text": "Began my programming journey in 2024." }
+  ],
+  "stack": [["C","siC"],["C++","siCplusplus"],["Python","siPython"],["JavaScript","siJavascript"],["TypeScript","siTypescript"],["HTML5","siHtml5"],["CSS3","siCss"],["React","siReact"],["Node.js","siNodedotjs"],["Git","siGit"],["GitHub","siGithub"],["Linux","siLinux"],["VS Code","none"],["Streamlit","siStreamlit"],["Vite","siVite"],["Wireshark","siWireshark"]],
+  "projects": [
+    { "name": "HTTPScope", "url": "https://github.com/prabhtheone/httpscope", "language": "Python", "tags": ["Cybersecurity","TLS","Streamlit"], "description": "A passive HTTPS/TLS security assessment dashboard that analyzes encrypted traffic metadata without decrypting payloads." },
+    { "name": "CivicBin AI", "url": "https://github.com/prabhtheone/CivicBin-AI", "language": "Python", "tags": ["AI","CivicTech","Machine Learning"], "description": "An AI-assisted review workflow that helps a human check video for possible waste-disposal incidents." },
+    { "name": "Crop-AI", "url": "https://github.com/prabhtheone/Crop-AI", "language": "Python", "tags": ["AI","Agriculture","Machine Learning"], "description": "A TensorFlow image classifier that identifies five crops and grades guava quality." },
+    { "name": "OmniRoute", "url": "https://github.com/prabhtheone/OmniRoute", "language": "TypeScript", "tags": ["Open Source","TypeScript","Collaboration"], "description": "Open-source contributions to the OmniRoute AI gateway, including merged pull requests upstream." }
+  ],
+  "links": [
+    { "name": "Instagram", "url": "https://instagram.com/prabhgill_10", "icon": "siInstagram" },
+    { "name": "GitHub", "url": "https://github.com/prabhtheone", "icon": "siGithub" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/prabhjot-singh-6aa788432", "icon": "none" },
+    { "name": "Email", "url": "mailto:jotgill1522@gmail.com", "icon": "siGmail" }
+  ],
+  "footer": { "command": "git push origin main", "done": "Everything up-to-date" },
+  "sample": { "commits": 100, "pullRequests": 10, "issues": 5, "stars": 3, "repositories": 12, "languages": { "Python": 50, "C": 30, "TypeScript": 15, "JavaScript": 5 } }
+}
