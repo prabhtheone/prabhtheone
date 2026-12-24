@@ -26,7 +26,7 @@ const wrap = (s, n) => s.split(' ').reduce((l, w) => {
   return l;
 }, ['']);
 const icon = (key, x, y, size, fill) => {
-  const i = icons[key];
+const i = icons[key];
   const line = `<path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="${fill}" stroke-width="2"/>`;
   return `<g transform="translate(${x} ${y}) scale(${size / 24})">${i ? `<path d="${i.path}" fill="${fill}"/>` : line}</g>`;
 };
@@ -49,20 +49,36 @@ const pixels = (word, x, y, cell, fill) => [...word.toUpperCase()].flatMap((ch, 
   (GLYPHS[ch] ?? []).flatMap((row, r) => [...row].map((b, c) =>
     b === '1' ? R(x + (n * 6 + c) * cell, y + r * cell, cell - 2, fill, A(n * 6 + c)) : ''))).join('');
 
-// 40x40 grid from the photo if present, initials otherwise; -1 = empty square
+
+// 40x40 grid for initials fallback; -1 = empty square
 async function faceGrid() {
-  if (existsSync(at(cfg.photo))) {
-    const { data: px, info } = await sharp(await readFile(at(cfg.photo))).rotate()
-      .resize(40, 40, { fit: 'cover', position: sharp.strategy.attention })
-      .flatten({ background: '#fff' }).grayscale().normalise().raw().toBuffer({ resolveWithObject: true });
-    return Array.from({ length: 1600 }, (_, i) => { const v = px[i * info.channels]; return v > 225 ? -1 : Math.min(6, Math.floor((225 - v) / 32)); });
-  }
   console.log(`No ${cfg.photo} found: header shows your initials.`);
   const g = Array(1600).fill(-1);
   cfg.fullName.split(' ').slice(0, 2).forEach((word, n) => GLYPHS[word[0].toUpperCase()].forEach((row, r) => [...row].forEach((b, c) => {
     if (b === '1') for (let y = 0; y < 3; y++) for (let x = 0; x < 3; x++) g[(9 + r * 3 + y) * 40 + 3 + n * 18 + c * 3 + x] = 4;
   })));
   return g;
+}
+
+async function portraitImage() {
+  if (!existsSync(at(cfg.photo))) {
+    return null;
+  }
+
+  const buffer = await sharp(await readFile(at(cfg.photo)))
+    .rotate()
+    .resize(320, 320, {
+    fit: 'cover',
+    position: sharp.strategy.attention
+    })
+    .recomb([
+      [0.299, 0.587, 0.114],
+      [0.075, 0.147, 0.028],
+      [0.06, 0.117, 0.023]
+    ])
+    .png()
+    .toBuffer();
+  return `data:image/png;base64,${buffer.toString('base64')}`;
 }
 
 function streaks(days) {
@@ -78,12 +94,26 @@ const day = d => new Date(d.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-
 const span = a => a.length ? `${day(a[0].date)} - ${day(a.at(-1).date)}` : 'No active streak';
 
 await mkdir(at('profile/cards/'), { recursive: true });
-const face = await faceGrid();
+const portrait = await portraitImage();
+const face = portrait ? null : await faceGrid();
 for (const mode of ['light', 'dark']) {
   const t = cfg.themes[mode], sq = t.sq;
   let b = '';
   for (let x = 0; x < 51; x++) for (let y = 0; y < 13; y++) b += R(430 + x * 16, 60 + y * 16, 13, sq[0], 'opacity=".55"');
+  if (portrait) {
+    b += `<defs>
+      <clipPath id="portraitClip">
+        <circle cx="220" cy="210" r="155"/>
+      </clipPath>
+    </defs>
+    <image href="${portrait}"
+      x="65" y="55"
+      width="310" height="310"
+      preserveAspectRatio="xMidYMid slice"
+      clip-path="url(#portraitClip)"/>`;
+  } else {
   b += face.map((l, i) => R(30 + (i % 40) * 9, 30 + Math.floor(i / 40) * 9, 8, l < 0 ? sq[0] : t.face[l], l < 0 ? '' : A((i % 40) + Math.floor(i / 40)))).join('');
+  }
   b += pixels(cfg.heroText, 440, 106, Math.min(17, Math.floor(820 / (cfg.heroText.length * 6))), sq[3]);
   b += `<rect class="s" x="430" y="60" width="50" height="206" fill="${sq[4]}" opacity="0"/>`;
   b += T(440, 320, cfg.role, 18, t.text) + T(440, 356, cfg.location, 18, t.muted);

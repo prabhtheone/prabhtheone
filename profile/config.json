@@ -7,7 +7,7 @@
   "location": "Moga, Punjab, India",
   "focus": "Open-source development, C/C++, Git, GitHub and contributing to established projects.",
   "started": 2024,
-  "photo": "profile/photo.jpg",
+  "photo": "profile/images/portrait.png",
   "themes": {
     "light": { "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "sq": ["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"], "face": ["#F7C6BF","#F3A79E","#F08A80","#E95450","#E1141A","#BD0F15","#9A0B10"] },
     "dark": { "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "sq": ["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"], "face": ["#3A0C10","#5A0D12","#7A1015","#9A1218","#E1141A","#FF5A5E","#FFA3A5"] }

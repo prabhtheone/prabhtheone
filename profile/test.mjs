@@ -16,7 +16,7 @@ for (const f of files) {
   assert.match(s, /@font-face.*base64,[A-Za-z0-9+/]{100}/, f + ' font');
   assert.match(s, /prefers-reduced-motion/, f);
   assert.match(s, /animation:a 12s/, f);
-  assert.doesNotMatch(s, /<script|<image|@import|:hover|href=|url\((?!data:)/, f + ' external content');
+  assert.doesNotMatch(s, /<script|@import|:hover|href="https?:|href="\/\/|url\((?!data:|#)/, f + ' external content');
 }
 const readme = await readFile('README.md', 'utf8');
 for (const [, p] of readme.matchAll(/(?:src|srcset)="\.\/([^"]+)"/g)) assert.ok(existsSync(p), 'missing ' + p);
