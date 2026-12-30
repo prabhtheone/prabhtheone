@@ -80,27 +80,6 @@
 
 - [#27535 — \[Server\] Bound design engine request body and return 413 on oversized payloads](https://github.com/meshery/meshery/pull/27535) · `meshery/meshery`
 
-### Closed without merge (20)
 
-- [#20130 — fix(cursor): preserve standard speed for Grok 4.7 effort aliases](https://github.com/cheaper-inference/OmniRoute/pull/20130) · `cheaper-inference/OmniRoute`
-- [#3489 — fix(agent-playground): preserve selected execution during refresh](https://github.com/future-agi/future-agi/pull/3489) · `future-agi/future-agi`
-- [#7963 — NEWS: Add missing punctuation to MIDI override entry](https://github.com/scummvm/scummvm/pull/7963) · `scummvm/scummvm`
-- [#14265 — fix(opencode-zen): route GPT-5.6 models through Responses API](https://github.com/cheaper-inference/OmniRoute/pull/14265) · `cheaper-inference/OmniRoute`
-- [#14198 — fix(ci): sync brace-expansion lockfile entry](https://github.com/cheaper-inference/OmniRoute/pull/14198) · `cheaper-inference/OmniRoute`
-- [#14195 — Fix/14191 pack artifact policy](https://github.com/cheaper-inference/OmniRoute/pull/14195) · `cheaper-inference/OmniRoute`
-- [#14193 — docs(cli): fix invalid config and models commands](https://github.com/cheaper-inference/OmniRoute/pull/14193) · `cheaper-inference/OmniRoute`
-- [#14192 — Fix/13997 cli docs](https://github.com/cheaper-inference/OmniRoute/pull/14192) · `cheaper-inference/OmniRoute`
-- [#82 — Fix/project api key support](https://github.com/gd3kr/BlenderGPT/pull/82) · `gd3kr/BlenderGPT`
-- [#13991 — Fix/windows tray supervisor hidden current](https://github.com/cheaper-inference/OmniRoute/pull/13991) · `cheaper-inference/OmniRoute`
-- [#13989 — fix(tray): hide supervised server process on Windows](https://github.com/cheaper-inference/OmniRoute/pull/13989) · `cheaper-inference/OmniRoute`
-- [#124947 — Revise contribution instructions in README.md](https://github.com/firstcontributions/first-contributions/pull/124947) · `firstcontributions/first-contributions`
-- [#124359 — Update error message for pushing changes](https://github.com/firstcontributions/first-contributions/pull/124359) · `firstcontributions/first-contributions`
-- [#124358 — Fix formatting and wording in README SSH instructions](https://github.com/firstcontributions/first-contributions/pull/124358) · `firstcontributions/first-contributions`
-- [#12145 — Fix package.json formatting issue](https://github.com/cheaper-inference/OmniRoute/pull/12145) · `cheaper-inference/OmniRoute`
-- [#124152 — Revise project description for clarity](https://github.com/firstcontributions/first-contributions/pull/124152) · `firstcontributions/first-contributions`
-- [#123917 — Revise ISSUE_TEMPLATE for better contributor instructions](https://github.com/firstcontributions/first-contributions/pull/123917) · `firstcontributions/first-contributions`
-- [#123816 — Revise pull request template for better readability](https://github.com/firstcontributions/first-contributions/pull/123816) · `firstcontributions/first-contributions`
-- [#123815 — Improve forking instructions in README](https://github.com/firstcontributions/first-contributions/pull/123815) · `firstcontributions/first-contributions`
-- [#2439 — Update copyright year to 2026](https://github.com/rust-lang/rustlings/pull/2439) · `rust-lang/rustlings`
 
 </details>
