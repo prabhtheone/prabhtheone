@@ -44,7 +44,7 @@
 ## 🤝 Pull Requests
 
 <details>
-<summary><strong>Explore all 48 pull requests</strong> · 27 merged · 1 open · 20 closed (not merged)</summary>
+<summary><strong>Explore all 48 pull requests</strong> · 27 merged · 1 open </summary>
 
 ### ✅ Merged (27)
 
