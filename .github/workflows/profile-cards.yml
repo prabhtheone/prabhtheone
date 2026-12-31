@@ -1,37 +1,17 @@
 name: Profile cards
+
+# Disabled on purpose: this workflow used to auto-commit to the profile
+# repository, which filled the contribution graph and (for profile-cards)
+# overwrote README.md. It no longer runs on a schedule or on push, and
+# even a manual run does nothing. The old version regenerated README.md from profile/render.mjs.
 on:
-  schedule:
-    - cron: '17 2 * * *'
   workflow_dispatch:
-  push:
-    paths:
-      - 'profile/**'
-      - '!profile/cards/**'
+
 permissions:
-  contents: write
-concurrency:
-  group: profile-cards
+  contents: read
+
 jobs:
-  render:
+  disabled:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm run fetch
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # no fresh data: fail here so real cards are never replaced by samples
-      - run: test -f profile/data/github.json
-      - run: npm run render
-      - run: npm test
-      - run: |
-          git add profile/cards README.md preview
-          git diff --cached --quiet && exit 0
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore: refresh profile cards'
-          git push
+      - run: echo "This workflow is disabled. It makes no commits."

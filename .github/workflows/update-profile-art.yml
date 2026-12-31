@@ -1,48 +1,17 @@
 name: Update profile artwork
 
+# Disabled on purpose: this workflow used to auto-commit to the profile
+# repository, which filled the contribution graph and (for profile-cards)
+# overwrote README.md. It no longer runs on a schedule or on push, and
+# even a manual run does nothing. The old version committed animated cards on every push.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: update-profile-art
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  profile-art:
+  disabled:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: scripts/requirements.txt
-      - name: Install renderer dependencies
-        run: python -m pip install -r scripts/requirements.txt
-      - name: Refresh daily contribution data
-        run: python scripts/fetch_contributions.py
-      - name: Render animated profile card stack
-        run: python scripts/render_profile_cards.py
-      - name: Rebase generated files onto the latest main
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p /tmp/profile-art/cards
-          cp data/contributions.json /tmp/profile-art/contributions.json
-          cp cards/*.svg /tmp/profile-art/cards/
-
-          git fetch origin main
-          git reset --hard origin/main
-
-          cp /tmp/profile-art/contributions.json data/contributions.json
-          cp /tmp/profile-art/cards/*.svg cards/
-      - name: Commit refreshed artwork
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: refresh animated profile cards [skip ci]"
-          file_pattern: "data/contributions.json cards/*.svg"
+      - run: echo "This workflow is disabled. It makes no commits."

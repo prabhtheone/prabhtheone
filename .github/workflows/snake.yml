@@ -1,36 +1,17 @@
 name: Generate monochrome snake contribution graph
 
+# Disabled on purpose: this workflow used to auto-commit to the profile
+# repository, which filled the contribution graph and (for profile-cards)
+# overwrote README.md. It no longer runs on a schedule or on push, and
+# even a manual run does nothing. The old version ran daily and on README pushes.
 on:
-  schedule:
-    - cron: "0 */24 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/snake.yml"
-      - "README.md"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  generate:
+  disabled:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
-      - name: Generate black and white contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#000000&color_dots=#FFFFFF,#E6E6E6,#BDBDBD,#777777,#000000
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#FFFFFF&color_dots=#000000,#333333,#666666,#AAAAAA,#FFFFFF
-
-      - name: Publish generated graph
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: echo "This workflow is disabled. It makes no commits."
