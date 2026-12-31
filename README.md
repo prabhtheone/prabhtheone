@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/media-generation-wide-cinematic-banner-inspired-0-e836dbef-149f-4f7c-9bce-8c0b08c108e9.jpg" width="100%" alt="A lone samurai in a field of pampas grass under a stormy sky"></p>
+<p align="center"><img src="./assets/ghost-banner.jpg" width="100%" alt="A lone samurai in a field of pampas grass under a stormy sky"></p>
 
 # PRABHJOT SINGH
 
@@ -33,11 +33,7 @@ goal        Become a strong, thoughtful software engineer
 
 ## Open source
 
-I am an open source contributor. I work on real production codebases, learn from maintainer feedback, and land changes with tests.
-
-**Meshery — 4 merged PRs.** I audited the server handlers, raised issue #27629, and bounded request bodies at 4 MiB with 413 responses: design engine (#27535), credentials with a shared `readBoundedBody` helper (#27671), events (#27705), and load test (#27718).
-
-**OmniRoute — 4 merged PRs.** Fixed a macOS serve crash when the port is free (#14812), Windows supervised console hiding (#13992), Kimi Coding K2.8 vision handling (#14117), and Grok 4.7 effort alias speed preservation (#20210).
+I am an open source contributor. I work on production-based codebases, learn from maintainer feedback, and land changes with tests.
 
 ## Projects & experiments
 
@@ -73,7 +69,7 @@ A two-stage TensorFlow/Keras pipeline: first identify the crop, then grade guava
 
 ### Beyond the terminal
 
-<p align="center"><img src="./assets/media-generation-large-cinematic-scene-inspired-0-fa591520-dc9a-48f9-966a-458824286685.jpg" width="100%" alt="A samurai walking through a maple forest with falling red leaves"></p>
+<p align="center"><img src="./assets/ghost-forest.jpg" width="100%" alt="A samurai walking through a maple forest with falling red leaves"></p>
 
 *Ghost of Tsushima* resonates with me — Jin Sakai's path is about honour, adaptation, and doing the hard thing when the old way stops working. He begins bound by the samurai code, then learns that protecting his people sometimes means breaking from tradition and becoming something new. That is how I approach engineering: respect the fundamentals, adapt when the problem demands it, and keep moving through the difficult parts. Discipline over ego, consistency over intensity — the storm does not stop for anyone, so you learn to walk through it.
 
