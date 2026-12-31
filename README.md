@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/ghost-banner.jpg" width="100%" alt="A lone samurai in a field of pampas grass under a stormy sky"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mersad-Moghaddam/omarchy-ghost-of-tsushima-theme/main/backgrounds/04-white-pampas-duel.jpg" width="100%" alt="A lone samurai in a field of pampas grass under a stormy sky"></p>
 
 # PRABHJOT SINGH
 
@@ -69,7 +69,7 @@ A two-stage TensorFlow/Keras pipeline: first identify the crop, then grade guava
 
 ### Beyond the terminal
 
-<p align="center"><img src="./assets/ghost-forest.jpg" width="100%" alt="A samurai walking through a maple forest with falling red leaves"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mersad-Moghaddam/omarchy-ghost-of-tsushima-theme/main/backgrounds/01-golden-forest.jpg" width="100%" alt="A samurai walking through a maple forest with falling red leaves"></p>
 
 *Ghost of Tsushima* resonates with me — Jin Sakai's path is about honour, adaptation, and doing the hard thing when the old way stops working. He begins bound by the samurai code, then learns that protecting his people sometimes means breaking from tradition and becoming something new. That is how I approach engineering: respect the fundamentals, adapt when the problem demands it, and keep moving through the difficult parts. Discipline over ego, consistency over intensity — the storm does not stop for anyone, so you learn to walk through it.
 
